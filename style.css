@@ -316,3 +316,174 @@ nav a:hover {
     font-size: 60px;
     margin-bottom: 20px;
 }
+
+/* ================= AUTH PAGE ================= */
+
+.auth-body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #e9d5ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+
+.auth-header {
+    text-align: center;
+    padding-top: 70px;
+}
+
+.auth-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    background: linear-gradient(to right, #6366f1, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+.auth-header p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Center Card Properly */
+
+.auth-card {
+    background: rgba(255, 255, 255, 0.9);
+    width: 480px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+    backdrop-filter: blur(10px);
+}
+
+/* Title */
+
+.auth-card h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Labels */
+
+.auth-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Input Box */
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.input-box span {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    font-size: 15px;
+}
+
+/* Focus Animation */
+
+.input-box:focus-within {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139,92,246,0.15);
+}
+
+/* Button */
+
+.gradient-btn {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 18px;
+    font-weight: 700;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 15px 35px rgba(147,51,234,0.35);
+    transition: 0.3s;
+}
+
+.gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 45px rgba(147,51,234,0.4);
+}
+
+/* Switch Link */
+
+.switch-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.switch-link a {
+    color: #7c3aed;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .auth-card {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .auth-header h1 {
+        font-size: 30px;
+    }
+}
+
+/* ================= OTP PAGE ================= */
+
+.auth-card label {
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.input-box input[name="otp"] {
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 6px;
+    font-weight: 600;
+}
+
+.switch-link a {
+    color: #7c3aed;
+    font-weight: 600;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
