@@ -1,0 +1,318 @@
+/* ================= GLOBAL ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f3e8ff);
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    background: linear-gradient(to right, #6366f1, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    color: #666;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* ================= CARD ================= */
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+/* ================= TEXTAREA ================= */
+
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 18px;
+    border-radius: 18px;
+    border: 2px solid #e5e7eb;
+    background: #f9fafb;
+    resize: none;
+    margin-top: 10px;
+}
+
+textarea:focus {
+    border-color: #8b5cf6;
+    outline: none;
+}
+
+/* ================= CHARACTER ROW ================= */
+
+.char-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ================= UPLOAD BOX ================= */
+
+.upload-box {
+    border: 2px dashed #c4b5fd;
+    border-radius: 20px;
+    padding: 50px;
+    text-align: center;
+    background: #faf5ff;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.upload-box:hover {
+    background: #f3e8ff;
+}
+
+/* ================= BUTTON ================= */
+
+.gradient-btn {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    padding: 18px;
+    border-radius: 18px;
+    border: none;
+    font-weight: 700;
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* ================= INFO BOX ================= */
+
+.info-box {
+    margin-top: 25px;
+    background: #f5f3ff;
+    padding: 20px;
+    border-radius: 18px;
+    font-size: 14px;
+}
+
+/* ================= SENSITIVE SECTION ================= */
+
+.warning-card {
+    background: #fff7ed;
+    border: 2px solid #fecaca;
+}
+
+.warning-card h2 {
+    color: #b91c1c;
+}
+
+.warning-text {
+    background: #fee2e2;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* ================= GRID FIX (IMPORTANT) ================= */
+
+.example-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* ================= EXAMPLE CARD ================= */
+
+.example {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #f87171;
+}
+
+.example h3 {
+    color: #b91c1c;
+}
+
+.detect {
+    background: #fef2f2;
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #991b1b;
+}
+
+/* ================= HELP BOX ================= */
+
+.help-box {
+    margin-top: 30px;
+    background: #f3f4f6;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+/* ================= NAVBAR FIX ================= */
+
+nav {
+    background: white;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+nav h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    background: linear-gradient(to right, #6366f1, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #7c3aed;
+}
+
+/* ================= HISTORY PAGE ================= */
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.history-card {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    border: 1px solid #e9d5ff;
+    transition: 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* Header row (Score + Date) */
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Score badge */
+
+.history-score {
+    background: #22c55e;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Date */
+
+.history-date {
+    font-size: 13px;
+    color: #888;
+}
+
+/* Content preview */
+
+.history-content {
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Media preview */
+
+.history-preview {
+    margin-top: 20px;
+}
+
+.history-preview img,
+.history-preview video {
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    max-width: 100%;
+}
+
+/* Download link */
+
+.history-preview a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #ede9fe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #6d28d9;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.history-preview a:hover {
+    background: #ddd6fe;
+}
+
+/* Empty state */
+
+.empty-history {
+    background: white;
+    padding: 60px;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.empty-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
